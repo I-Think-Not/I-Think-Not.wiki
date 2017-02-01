@@ -12,7 +12,7 @@
 - writer(user)
 - writeDate
 - status
-- label(Labal list)
+- label(label list)
 - milestone(milestone list)
 - asssines (user list)
 - comment (comment list)

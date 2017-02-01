@@ -3,7 +3,7 @@
 - name (내이름)
 - userId (유저아이디)
 - password
-- profile
+- profile (사진경로)
 
 ###Issue.java
 - id

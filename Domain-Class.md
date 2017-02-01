@@ -1,7 +1,7 @@
 ###User.java
 - id
-- name
-- userId
+- name (내이름)
+- userId (유저아이디)
 - password
 - profile
 

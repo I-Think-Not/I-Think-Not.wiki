@@ -5,13 +5,13 @@
 --예시--
 
 ###UserController.java
-* /users(GET), index() : 목록
-* /users/new(GET), form() : 생성 폼
-* /users(POST), create() : 생성
-* /users/{id}(GET), show() : 상세 보기
-* /users/{id}/edit(GET), edit() : 수정 폼
-* /users/{id}(PUT), update() : 수정
-* /users/{id}(DELETE), delete() : 삭제
+* /user(GET), index() : 목록
+* /user/new(GET), form() : 생성 폼
+* /user(POST), create() : 생성
+* /user/{id}(GET), show() : 상세 보기
+* /user/{id}/edit(GET), edit() : 수정 폼
+* /user/{id}(PUT), update() : 수정
+* /user/{id}(DELETE), delete() : 삭제
 
 ###IssueController.java
 * /issue(GET), index() : 목록

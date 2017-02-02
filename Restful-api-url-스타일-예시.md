@@ -3,15 +3,10 @@
 * 기존 url을 다음 스타일로 리팩토링한다.
 
 --예시--
-/users(GET), index() : 목록
-/users/new(GET), form() : 생성 폼
-
-/users(POST), create() : 생성
-
-/users/{id}(GET), show() : 상세 보기
-
-/users/{id}/edit(GET), edit() : 수정 폼
-
-/users/{id}(PUT), update() : 수정
-
-/users/{id}(DELETE), delete() : 삭제
+* /users(GET), index() : 목록
+* /users/new(GET), form() : 생성 폼
+* /users(POST), create() : 생성
+* /users/{id}(GET), show() : 상세 보기
+* /users/{id}/edit(GET), edit() : 수정 폼
+* /users/{id}(PUT), update() : 수정
+* /users/{id}(DELETE), delete() : 삭제

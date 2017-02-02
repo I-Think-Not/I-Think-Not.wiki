@@ -4,7 +4,6 @@
 
 --예시--
 /users(GET), index() : 목록
-
 /users/new(GET), form() : 생성 폼
 
 /users(POST), create() : 생성

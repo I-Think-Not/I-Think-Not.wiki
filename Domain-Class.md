@@ -6,16 +6,30 @@
 - profile (사진경로)
 
 ###Issue.java
-- id
-- subject
-- contents
-- writer(user)
-- writeDate
-- status
-- label(label list)
-- milestone(milestone list)
-- asssines (user list)
-- comment (comment list)
+        @Id
+	@GeneratedValue
+	private Long id;
+	@Column(length = 100, nullable = false)
+	private String subject;
+	@Lob
+	private String contents;
+	@Column(nullable = false)
+	private Date creationDate;
+	@Column
+	private Date updateDate;
+	@Enumerated(EnumType.STRING)
+	private IssueState state;
+	@ManyToOne
+	private User writer;
+	@ManyToOne
+	private Milestone milestone;
+	@ManyToMany
+	private List<Label> labels;
+	@OneToMany
+	private List<User> assignee;
+	@OneToMany(mappedBy="issue",cascade=CascadeType.REMOVE)
+	private List<Comment> comments;
+	
 
 ###Label.java
 - id
